@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="btn" bindtap="toRequest">发布定制需求</view>
+  <view class="btn" bindtap="fetchAll">刷新</view>
+  <block wx:for="{{list}}" wx:key="_id">
+    <view class="card" data-id="{{item._id}}" bindtap="toDetail">
+      <view class="title">{{item.title}}</view>
+      <view class="subtitle">{{item.region}} {{item.craft}} {{item.flavors}}</view>
+      <view class="subtitle">¥{{item.priceRange.min}} - ¥{{item.priceRange.max}}</view>
+    </view>
+  </block>
+  <view class="card">
+    <view class="title">我的定制需求</view>
+    <block wx:for="{{myRequests}}" wx:key="_id">
+      <view class="card" data-id="{{item._id}}" bindtap="toMyDetail">
+        <view class="subtitle">{{item.era}} {{item.region}} {{item.taste}} {{item.craft}}</view>
+        <view class="subtitle">预算：¥{{item.budgetRange.min}} - ¥{{item.budgetRange.max}}</view>
+        <view class="subtitle">发布于：{{item.createdAt}}</view>
+      </view>
+    </block>
+    <view class="subtitle" wx:if="{{!myRequests.length}}">暂无我的需求</view>
+  </view>
+  
+</view>

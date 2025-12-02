@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="card">
+    <input placeholder="标题" data-key="title" bindinput="onInput" />
+    <input placeholder="描述" data-key="desc" bindinput="onInput" />
+    <input placeholder="价区间最小" type="number" data-key="priceRange.min" bindinput="onInput" />
+    <input placeholder="价区间最大" type="number" data-key="priceRange.max" bindinput="onInput" />
+    <view class="btn" bindtap="addImage">添加图片</view>
+    <view>
+      <block wx:for="{{form.images}}" wx:key="*this">
+        <image src="{{item}}" mode="aspectFill" style="width:200rpx;height:200rpx;margin-right:16rpx"/>
+      </block>
+    </view>
+    <view class="btn" bindtap="create">上架</view>
+  </view>
+  <view class="card">
+    <view class="title">已上架（SNACKS）</view>
+    <block wx:for="{{items}}" wx:key="_id">
+      <view class="subtitle">{{item.title}} ¥{{item.priceRange.min}}-{{item.priceRange.max}}</view>
+    </block>
+  </view>
+</view>

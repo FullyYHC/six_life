@@ -1,0 +1,23 @@
+node_modules/
+cloudfunctions/**/node_modules/
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+tmp/
+temp/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Local env
+.env
+.env.*

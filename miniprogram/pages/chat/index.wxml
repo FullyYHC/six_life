@@ -1,0 +1,9 @@
+<view class="container">
+  <view class="card">
+    <block wx:for="{{messages}}" wx:key="index">
+      <view class="subtitle">{{item.text}}</view>
+    </block>
+  </view>
+  <input placeholder="输入消息" bindinput="onInput" value="{{input}}" />
+  <view class="btn" bindtap="send">发送</view>
+</view>

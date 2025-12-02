@@ -1,0 +1,9 @@
+<view class="container" wx:if="{{item}}">
+  <view class="card">
+    <view class="title">{{item.title}}</view>
+    <view class="subtitle">{{item.desc}}</view>
+    <view class="subtitle">价格区间：¥{{item.priceRange.min}} - ¥{{item.priceRange.max}}</view>
+  </view>
+  <view class="btn" bindtap="toChat">联系定制大师</view>
+  <view class="btn" bindtap="toCheckout">下单托管支付</view>
+</view>

@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="card">
+    <view class="title">云环境状态：{{cloudStatus}}</view>
+    <view class="subtitle" wx:if="{{cloudEnv}}">当前环境：{{cloudEnv}}</view>
+    <view class="subtitle" wx:if="{{cloudError}}">错误：{{cloudError}}</view>
+    <view class="btn" bindtap="checkCloud">重新检测</view>
+  </view>
+  <view class="card">
+    <view class="title">模块入口</view>
+    <view>
+      <block wx:for="{{modules}}" wx:key="key">
+        <view class="btn" data-path="{{item.path}}" bindtap="toModule">{{item.name}}</view>
+      </block>
+    </view>
+  </view>
+  <view class="card">
+    <view class="title">个人中心</view>
+    <view class="btn" bindtap="toProfile">个人资料</view>
+    <view class="btn" bindtap="toListingsManage">上架管理</view>
+  </view>
+  <view class="card">
+    <view class="title">零食定售推荐</view>
+    <view class="subtitle" bindtap="toSnackRequest">快速发布定制需求</view>
+    <block wx:for="{{snacks}}" wx:key="_id">
+      <view class="card" data-id="{{item._id}}" bindtap="toSnackDetail">
+        <view class="title">{{item.title}}</view>
+        <view class="subtitle">价格区间：¥{{item.priceRange.min}} - ¥{{item.priceRange.max}}</view>
+      </view>
+    </block>
+  </view>
+</view>

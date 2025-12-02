@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/snacks/home/index",
+    "pages/snacks/detail/index",
+    "pages/snacks/request-create/index",
+    "pages/snacks/request-detail/index",
+    "pages/checkout/index",
+    "pages/profile/index",
+    "pages/listings/manage/index",
+    "pages/profile/editor/index",
+    "pages/chat/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "六味人生",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

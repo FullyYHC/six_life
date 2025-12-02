@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="card">
+    <input placeholder="时代背景" data-key="era" bindinput="onInput" />
+    <input placeholder="地域特征" data-key="region" bindinput="onInput" />
+    <input placeholder="风味口感" data-key="taste" bindinput="onInput" />
+    <input placeholder="制作工艺" data-key="craft" bindinput="onInput" />
+    <input placeholder="原材料要求" data-key="ingredients" bindinput="onInput" />
+    <input placeholder="预算最小" type="number" data-key="budgetMin" bindinput="onInput" />
+    <input placeholder="预算最大" type="number" data-key="budgetMax" bindinput="onInput" />
+  </view>
+  <view class="btn" bindtap="submit">提交</view>
+</view>

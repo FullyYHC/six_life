@@ -1,0 +1,11 @@
+<view class="container">
+  <view class="card">
+    <input placeholder="时代背景" value="{{form.era}}" data-key="era" bindinput="onInput" />
+    <input placeholder="地域特征" value="{{form.region}}" data-key="region" bindinput="onInput" />
+    <input placeholder="风味口感" value="{{form.taste}}" data-key="taste" bindinput="onInput" />
+    <input placeholder="制作工艺" value="{{form.craft}}" data-key="craft" bindinput="onInput" />
+    <input placeholder="原材料要求" value="{{form.ingredients}}" data-key="ingredients" bindinput="onInput" />
+  </view>
+  <view class="btn" bindtap="save">保存</view>
+  <view class="btn" bindtap="remove">删除</view>
+</view>

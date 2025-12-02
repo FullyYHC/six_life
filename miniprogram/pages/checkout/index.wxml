@@ -1,0 +1,8 @@
+<view class="container">
+  <view class="card">
+    <view class="title">订单</view>
+    <view class="subtitle">{{orderId}}</view>
+    <view class="subtitle">状态：{{status}}</view>
+  </view>
+  <view class="btn" bindtap="prepay">托管支付</view>
+</view>

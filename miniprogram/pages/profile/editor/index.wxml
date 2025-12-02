@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="card">
+    <image src="{{previewAvatarUrl}}" mode="aspectFill" style="width:120rpx;height:120rpx;border-radius:60rpx"/>
+    <view class="btn" bindtap="chooseAvatar">更换头像</view>
+    <input placeholder="姓名" value="{{form.realName}}" data-key="realName" bindinput="onInput" />
+    <input placeholder="技能特长" value="{{form.skills}}" data-key="skills" bindinput="onInput" />
+    <textarea placeholder="个人简介" value="{{form.bio}}" data-key="bio" bindinput="onInput"></textarea>
+  </view>
+  <view class="card">
+    <view class="title">图册（最多5张，建议3-5张）</view>
+    <view class="albums">
+      <block wx:for="{{previewAlbums}}" wx:key="*this" wx:for-index="idx">
+        <view class="img-wrap">
+          <image src="{{item}}" mode="aspectFill" class="img"/>
+          <view class="del" data-idx="{{idx}}" bindtap="removeAlbum">×</view>
+        </view>
+      </block>
+    </view>
+    <view class="btn" bindtap="chooseAlbums">添加图片</view>
+  </view>
+  <view class="btn" bindtap="save">保存</view>
+</view>
